@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /api/
+Disallow: /r/
 Sitemap: https://cheki.sorokintech.ru/sitemap.xml
-

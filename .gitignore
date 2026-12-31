@@ -4,3 +4,6 @@ dist/
 *.png
 design-before.json
 design-after.json
+
+!public/blog/
+!public/blog/**
