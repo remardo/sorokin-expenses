@@ -2,7 +2,7 @@
 
 Русский браузерный реестр расходов по объектам с фотографиями чеков.
 
-Сайт: https://expenses.sorokintech.ru
+Сайт: https://cheki.sorokintech.ru
 
 ## Возможности
 
@@ -32,7 +32,7 @@ npm test
 npm run build
 ```
 
-Dockerfile собирает Vite и отдаёт `dist` через nginx, порт 80. Canonical, robots.txt и sitemap.xml настроены для expenses.sorokintech.ru.
+Dockerfile собирает Vite и отдаёт `dist` через nginx, порт 80. Canonical, robots.txt и sitemap.xml настроены для cheki.sorokintech.ru.
 
 ## Монетизация
 
@@ -47,3 +47,4 @@ Dockerfile собирает Vite и отдаёт `dist` через nginx, пор
 Браузерный QA: демонстрационный итог 6 940,50 ₽; отбор квартиры 6 050,50 ₽; сжатие PNG 1800×1200, ZIP с реальными JPEG/CSV, JSON с фото и перезагрузка, отказ повреждённого импорта, PDF. Диалог фото открывает изображение 1400 px. Axe WCAG A/AA не обнаружил нарушений; ширины 360/390/768/1440 проверены без переполнения. Физическая печать не проверялась.
 
 Дизайн описан в DESIGN-PLAN.md, проверка frontend-design и unslop-ui в DESIGN-REVIEW.md.
+

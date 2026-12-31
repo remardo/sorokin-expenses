@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://expenses.sorokintech.ru/sitemap.xml
+Sitemap: https://cheki.sorokintech.ru/sitemap.xml
+
